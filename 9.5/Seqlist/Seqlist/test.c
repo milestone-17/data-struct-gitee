@@ -23,8 +23,8 @@ void SLTest01()
 	SLprint(s1);
 	SLPushFront(&s1, 6);
 	SLprint(s1);
-	//尾删
-	SLPopBack(&s1);
+	//尾删与头删
+	/*SLPopBack(&s1);
 	SLprint(s1);
 	SLPopBack(&s1);
 	SLprint(s1);
@@ -33,7 +33,16 @@ void SLTest01()
 	SLPopFront(&s1);
 	SLprint(s1);
 	SLPopFront(&s1);
+	SLprint(s1);*/
+	//指定位置插入
+	SLPushRanm(&s1, 3, 4);
 	SLprint(s1);
+	//查找是否有数
+	int find = SLFind(&s1, 10);
+	if (find < 0)
+		printf("没有\n");
+	else
+		printf("找到了,下标为:%d", find);
 	SLDestory(&s1);
 }
 int main()

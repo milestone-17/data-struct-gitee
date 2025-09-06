@@ -36,4 +36,6 @@ void SLPushBack(SL* ps, SLDateType x);
 void SLPushFront(SL* ps, SLDateType x);
 void SLPopBack(SL* ps);
 void SLPopFront(SL*ps);
+void SLPushRanm(SL* ps,int pop,SLDateType x);
+int SLFind(SL* ps, SLDateType x);
 
