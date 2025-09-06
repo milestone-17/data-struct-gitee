@@ -20,19 +20,71 @@ void  SLDestory(SL* ps)
 	ps->arr = NULL;
 	ps->size = ps->capacity = 0;
 }
-//尾插
-void SLPopBack(SL* ps, SLDateType x)
+void SLapply(SL* ps)
 {
-	//ps->arr[ps->size] = x;
-	//ps->size++;
 	//插入数据之前先看空间大小够不够
 	if (ps->capacity == ps->size)
 	{
-		realloc(ps, sizeof(SLDateType));
+		
+	/*if (ps->arr == NULL)
+		return;*/
+		//
+		SLDateType newcapacity = ps->capacity == 0 ? 4 : 2 * ps->capacity;
+		SLDateType* temp = (SLDateType*)realloc(ps->arr, newcapacity * sizeof(SLDateType));
+		if (newcapacity == NULL)
+		{
+			perror("realloc");
+			exit(1);
+		}
+		//空间申请成功
+		ps->capacity = newcapacity;
+		ps->arr = temp;
 	}
+}
+void SLprint(SL s)
+{
+	for (int i = 0; i < s.size; i++)
+		printf("%d ", s.arr[i]);
+	printf("\n");
+}
+//尾插
+void SLPushBack(SL* ps, SLDateType x)
+{
+	assert(ps);
+	//ps->arr[ps->size] = x;
+	//ps->size++;
+	
+		//申请空间,每次写太过麻烦,所以直接写一个函数
+	SLapply(ps);
 	ps->arr[ps->size++] = x;
 }
-void SLPopFront(SL* ps, SLDateType x)
+void SLPushFront(SL* ps, SLDateType x)
 {
-
+	assert(ps);
+	SLapply(ps);
+	//头插交换数据,可以采用循环,也可以采用memove,使用循环,若数过大,可能导致效率低
+	/*for (int i = ps->size; i >0; i--)
+	{
+		ps->arr[i] = ps->arr[i-1];
+	}*/
+	memmove(ps->arr + 1, ps->arr, sizeof(SLDateType) * ps->size);
+	ps->arr[0] = x;
+	ps->size++;
+}
+void SLPopBack(SL* ps)
+{
+	assert(ps);
+	assert(ps->size);
+	ps->size--;
+}
+void SLPopFront(SL* ps)
+{
+	assert(ps);
+	assert(ps->size);
+	/*for (int i = 0; i<ps->size; i++)
+	{
+		ps->arr[i] = ps->arr[i + 1];
+	}*/
+	memmove(ps->arr, ps->arr + 1, sizeof(SLDateType) * ps->size);
+	ps->size--;
 }

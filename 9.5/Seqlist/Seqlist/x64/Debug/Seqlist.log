@@ -1,4 +1,3 @@
 ﻿  SeqList.c
-  test.c
-  正在生成代码...
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(34,19): warning C4047: “==”:“SLDateType”与“void *”的间接级别不同
   Seqlist.vcxproj -> D:\code\data-struct\9.5\Seqlist\x64\Debug\Seqlist.exe

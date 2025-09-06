@@ -2,6 +2,8 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <assert.h>
+#include <string.h>
 //静态顺序表
 // //#define N 100
 //struct SeqList
@@ -30,6 +32,8 @@ void SLInit(SL* ps);
 //顺序表的初始化
 void  SLDestory(SL* ps);
 //从头部插入 / 从尾部插入
-void SLPopBack(SL* ps, SLDateType x);
-void SLPopFront(SL* ps, SLDateType x);
+void SLPushBack(SL* ps, SLDateType x);
+void SLPushFront(SL* ps, SLDateType x);
+void SLPopBack(SL* ps);
+void SLPopFront(SL*ps);
 
