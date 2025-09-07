@@ -13,12 +13,12 @@ void SLDestory(SL* ps)
 	ps->arr = NULL;
 	ps->size = ps->capacity = 0;
 }
-void SLprint(SL ps)
-{
-	for (int i = 0; i < ps.size; i++)
-		printf("%d ", ps.arr[i]);
-	printf("\n");
-}
+//void SLprint(SL ps)
+//{
+//	for (int i = 0; i < ps.size; i++)
+//		printf("%d ", ps.arr[i]);
+//	printf("\n");
+//}
 void SLApply(SL* ps)
 {
 	if(ps->size == ps->capacity)
@@ -80,13 +80,13 @@ void SLCleanNoknow(SL* ps, int n)
 	memmove(ps->arr + n, ps->arr + n + 1, sizeof(SLDateType) * (ps->size - n - 1));
 	ps->size--;
 }
-int SLFind(SL* ps, int n)
-{
-	assert(ps);
-	for (int i = 0; i < ps->size; i++)
-	{
-		if (ps->arr[i] == n)
-			return i;
-	}
-	return -1;//如果没有,返回值应该小于0,因为下标大于等于0
-}
+//int SLFind(SL* ps, int n)
+//{
+//	assert(ps);
+//	for (int i = 0; i < ps->size; i++)
+//	{
+//		if (ps->arr[i] == n)
+//			return i;
+//	}
+//	return -1;//如果没有,返回值应该小于0,因为下标大于等于0
+//}

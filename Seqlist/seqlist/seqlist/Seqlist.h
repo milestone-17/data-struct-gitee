@@ -3,7 +3,9 @@
 #include <stdlib.h>
 #include <assert.h>
 #include <string.h>
-typedef int SLDateType; //此处进行重命名,是为了以后要进行更换数据类型便于更换
+#include "Contacts.h"
+//typedef int SLDateType; //此处进行重命名,是为了以后要进行更换数据类型便于更换
+typedef PnInfo SLDateType;
 typedef struct SeqList
 {
 	SLDateType* arr;

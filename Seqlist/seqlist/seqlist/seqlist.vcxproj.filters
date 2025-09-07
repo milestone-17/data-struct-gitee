@@ -21,9 +21,15 @@
     <ClCompile Include="Seqlist.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="Contacts.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Seqlist.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Contacts.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>
