@@ -22,4 +22,5 @@ void ConAdd(Contact* con)
 	scanf("%s", fo.gender);
 	printf(" ‰»ÎµÁª∞:\n");
 	scanf("%s",fo.tale);
+	//ss
 }
