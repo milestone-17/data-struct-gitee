@@ -4,38 +4,23 @@
 #include <stdlib.h>
 #include <assert.h>
 #include <string.h>
-//静态顺序表
-// //#define N 100
-//struct SeqList
-//{
-//	int arr[N];
-//	int size;//有效数据个数
-//};
-//动态顺序表
-//typedef int SLDateType;
-//typedef struct SeqList
-//{
-//	SLDateType* arr[N];
-//	int size;
-//	int capacity;//空间大小
-//}SL;
-//void SLInit(SL ps);SL未初始化,原因原因用的是传值  实参传给形参传值是    传值 (值拷贝)  没值,无法拷贝
-typedef int SLDateType;
-typedef struct SeqList
-{
-	SLDateType* arr;
-	int size;
-	int capacity;//空间大小
-}SL;
-//顺序表的销毁
-void SLInit(SL* ps);
-//顺序表的初始化
-void  SLDestory(SL* ps);
-//从头部插入 / 从尾部插入
-void SLPushBack(SL* ps, SLDateType x);
-void SLPushFront(SL* ps, SLDateType x);
-void SLPopBack(SL* ps);
-void SLPopFront(SL*ps);
-void SLPushRanm(SL* ps,int pop,SLDateType x);
-int SLFind(SL* ps, SLDateType x);
+#include "Contacts.h"
+//定义好了结构体类型,往顺序表存
+//对通讯录操作,就是对顺序表初始化
+//所以对顺序表改名,为了直观观察
+typedef struct SeqList Contact;//前置声明
+//通讯录初始化
+void ContactInit(Contact* con);
+//通讯录销毁
+void ContactDestory(Contact* con);
+//通讯录添加数据
+void ContactAdd(Contact* con);
+//通讯录删除数据
+void ContactClean(Contact* con);
+//通讯录的修改
+void ContactModify(Contact* con);
+//通讯录的查找
+void ContactFind(Contact* con);
+//展示通讯录数据
+void ContactShow(Contact* con);
 

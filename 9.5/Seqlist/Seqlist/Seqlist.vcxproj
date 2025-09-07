@@ -19,9 +19,11 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Contacts.h" />
     <ClInclude Include="SeqList.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="contacts.c" />
     <ClCompile Include="SeqList.c" />
     <ClCompile Include="test.c" />
   </ItemGroup>

@@ -1,3 +1,48 @@
-﻿  SeqList.c
-D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(34,19): warning C4047: “==”:“SLDateType”与“void *”的间接级别不同
-  Seqlist.vcxproj -> D:\code\data-struct\9.5\Seqlist\x64\Debug\Seqlist.exe
+﻿  contacts.c
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.h(15,16): error C2011: “personInfo”:“struct”类型重定义
+  (编译源文件“contacts.c”)
+      D:\code\data-struct\9.5\Seqlist\Seqlist\Contacts.h(7,16):
+      参见“personInfo”的声明
+  
+D:\code\data-struct\9.5\Seqlist\Seqlist\contacts.c(7,2): warning C4013: “SLInit”未定义；假设外部返回 int
+D:\code\data-struct\9.5\Seqlist\Seqlist\contacts.c(11,2): warning C4013: “SLDestory”未定义；假设外部返回 int
+D:\code\data-struct\9.5\Seqlist\Seqlist\contacts.c(16,8): warning C4477: “scanf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“Contact *”
+D:\code\data-struct\9.5\Seqlist\Seqlist\contacts.c(17,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\contacts.c(16,2): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  SeqList.c
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.h(15,16): error C2011: “personInfo”:“struct”类型重定义
+  (编译源文件“SeqList.c”)
+      D:\code\data-struct\9.5\Seqlist\Seqlist\Contacts.h(7,16):
+      参见“personInfo”的声明
+  
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(8,15): error C2143: 语法错误: 缺少“)”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(8,15): error C2143: 语法错误: 缺少“{”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(8,19): error C2059: 语法错误:“)”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(8,17): error C2054: 在“ps”之后应输入“(”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(14,19): error C2143: 语法错误: 缺少“)”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(14,19): error C2143: 语法错误: 缺少“{”(在“*”的前面)
+  正在生成代码...
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(14,23): error C2059: 语法错误:“)”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(14,21): error C2054: 在“ps”之后应输入“(”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(23,16): error C2143: 语法错误: 缺少“)”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(23,16): error C2143: 语法错误: 缺少“{”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(23,20): error C2059: 语法错误:“)”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(23,18): error C2054: 在“ps”之后应输入“(”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(51,19): error C2143: 语法错误: 缺少“)”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(51,19): error C2143: 语法错误: 缺少“{”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(51,36): error C2146: 语法错误: 缺少“;”(在标识符“x”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(51,37): error C2059: 语法错误:“)”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(51,36): error C2054: 在“x”之后应输入“(”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(61,20): error C2143: 语法错误: 缺少“)”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(61,20): error C2143: 语法错误: 缺少“{”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(61,37): error C2146: 语法错误: 缺少“;”(在标识符“x”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(61,38): error C2059: 语法错误:“)”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(61,37): error C2054: 在“x”之后应输入“(”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(74,18): error C2143: 语法错误: 缺少“)”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(74,18): error C2143: 语法错误: 缺少“{”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(74,22): error C2059: 语法错误:“)”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(74,20): error C2054: 在“ps”之后应输入“(”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(80,19): error C2143: 语法错误: 缺少“)”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(80,19): error C2143: 语法错误: 缺少“{”(在“*”的前面)
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(80,23): error C2059: 语法错误:“)”
+D:\code\data-struct\9.5\Seqlist\Seqlist\SeqList.c(80,21): error C2054: 在“ps”之后应输入“(”

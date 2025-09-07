@@ -29,11 +29,11 @@ void SLapply(SL* ps)
 	/*if (ps->arr == NULL)
 		return;*/
 		//
-		SLDateType newcapacity = ps->capacity == 0 ? 4 : 2 * ps->capacity;
+		int newcapacity = ps->capacity == 0 ? 4 : 2 * ps->capacity;
 		SLDateType* temp = (SLDateType*)realloc(ps->arr, newcapacity * sizeof(SLDateType));
-		if (newcapacity == NULL)
+		if (temp == NULL)
 		{
-			perror("realloc");
+			perror("realloc fail");
 			exit(1);
 		}
 		//¿Õ¼äÉêÇë³É¹¦
@@ -41,12 +41,12 @@ void SLapply(SL* ps)
 		ps->arr = temp;
 	}
 }
-void SLprint(SL s)
-{
-	for (int i = 0; i < s.size; i++)
-		printf("%d ", s.arr[i]);
-	printf("\n");
-}
+//void SLprint(SL s)
+//{
+//	for (int i = 0; i < s.size; i++)
+//		printf("%d ", s.arr[i]);
+//	printf("\n");
+//}
 //Î²²å
 void SLPushBack(SL* ps, SLDateType x)
 {
@@ -69,7 +69,7 @@ void SLPushFront(SL* ps, SLDateType x)
 	}*/
 	memmove(ps->arr + 1, ps->arr, sizeof(SLDateType) * ps->size);
 	ps->arr[0] = x;
-	ps->size++;
+	ps->size++;		
 }
 void SLPopBack(SL* ps)
 {
