@@ -135,7 +135,7 @@ void WriteCon(Contact* con)
 	FILE* pf = fopen("contact.txt", "wb");
 	if (pf == NULL)
 	{
-		perror("fopen error!\n");
+		perror("fopen\n");
 		return;
 	}
 	fwrite(con->arr, sizeof(PnInfo), con->size, pf);

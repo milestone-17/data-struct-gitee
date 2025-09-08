@@ -46,8 +46,7 @@
               "ViewState": "AgIAABgAAAAAAAAAAAAAAB0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-09-07T13:42:59.295Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
@@ -58,8 +57,7 @@
               "ViewState": "AgIAAAAAAAAAAAAAAADwvwEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-09-07T14:59:46.327Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -73,7 +71,7 @@
               "RelativeDocumentMoniker": "seqlist\\Contacts.c",
               "ToolTip": "D:\\code\\data-struct\\Seqlist\\seqlist\\seqlist\\Contacts.c",
               "RelativeToolTip": "seqlist\\Contacts.c",
-              "ViewState": "AgIAAHsAAAAAAAAAAAD4v4oAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAHsAAAAAAAAAAAD4v4cAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-09-07T13:42:22.435Z",
               "EditorCaption": ""
@@ -88,8 +86,7 @@
               "RelativeToolTip": "seqlist\\Seqlist.h",
               "ViewState": "AgIAABIAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-09-07T02:52:30.207Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-07T02:52:30.207Z"
             },
             {
               "$type": "Document",
@@ -101,8 +98,7 @@
               "RelativeToolTip": "seqlist\\Seqlist.c",
               "ViewState": "AgIAADsAAAAAAAAAAAAAAE4AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-09-07T02:51:47.608Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-07T02:51:47.608Z"
             },
             {
               "$type": "Document",
@@ -114,8 +110,7 @@
               "RelativeToolTip": "seqlist\\test.c",
               "ViewState": "AgIAAFUAAAAAAAAAAAD4v1EAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-09-07T02:51:34.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-07T02:51:34.31Z"
             }
           ]
         },
