@@ -1,2 +1,4 @@
 ﻿  Contacts.c
+D:\code\data-struct\Seqlist\seqlist\seqlist\Contacts.c(8,16): warning C4133: “函数”: 从“const int *”到“const char *”的类型不兼容
+D:\code\data-struct\Seqlist\seqlist\seqlist\Contacts.c(8,20): warning C4133: “函数”: 从“const int *”到“const char *”的类型不兼容
   seqlist.vcxproj -> D:\code\data-struct\Seqlist\seqlist\x64\Debug\seqlist.exe

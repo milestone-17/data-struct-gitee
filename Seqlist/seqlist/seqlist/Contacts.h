@@ -24,10 +24,16 @@ void ConDestory(Contact* con);
 //通讯录的添加
 void ConAdd(Contact* con);
 //通讯录的删除
-void ConClean(Contact*con)
-//通讯录的查找
-
-//通讯录的修改
-
+void ConClean(Contact* con);
 //展示通讯录的数据
+void ConShow(Contact* con);
+//通讯录的查找
+void ConFind(Contact* con);
+//通讯录的修改
+void ConFix(Contact* con);
+//通讯录的导入
+void ReadCon(Contact* con);
+//通讯录的保存
+void WriteCon(Contact* con);
+
 
