@@ -1,0 +1,8 @@
+﻿  SList.c
+D:\code\data-struct\Seqlist\test.c\test.c\SList.c(31,10): warning C4047: “=”:“SLTNode *”与“SLTNode **”的间接级别不同
+D:\code\data-struct\Seqlist\test.c\test.c\SList.c(45,13): warning C4047: “=”:“SListNode *”与“SLTNode **”的间接级别不同
+D:\code\data-struct\Seqlist\test.c\test.c\SList.c(27,11): warning C4047: “初始化”:“SLTNode **”与“SLTNode *”的间接级别不同
+D:\code\data-struct\Seqlist\test.c\test.c\SList.c(145,30): warning C4028: 形参 1 与声明不一致
+D:\code\data-struct\Seqlist\test.c\test.c\SList.c(153,25): warning C4028: 形参 1 与声明不一致
+D:\code\data-struct\Seqlist\test.c\test.c\SList.c(22,1): warning C4715: “SLTApply”: 不是所有的控件路径都返回值
+  test.c.vcxproj -> D:\code\data-struct\Seqlist\test.c\x64\Debug\test.c.exe
