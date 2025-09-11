@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\data-struct\\9.11\\9.11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD805932-99BA-4C06-9719-D4FB3041963A}|9.11\\9.11.vcxproj|D:\\code\\data-struct\\9.11\\9.11\\9.11\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CD805932-99BA-4C06-9719-D4FB3041963A}|9.11\\9.11.vcxproj|solutionrelative:9.11\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.c",
+              "DocumentMoniker": "D:\\code\\data-struct\\9.11\\9.11\\9.11\\test.c",
+              "RelativeDocumentMoniker": "9.11\\test.c",
+              "ToolTip": "D:\\code\\data-struct\\9.11\\9.11\\9.11\\test.c",
+              "RelativeToolTip": "9.11\\test.c",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-11T07:19:52.591Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 863,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
