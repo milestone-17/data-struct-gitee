@@ -15,7 +15,7 @@ SLTNode* SLTApply(SLTDateType x)
 	if (newnode == NULL)
 	{
 		perror("malloc");
-		exit(1);
+		exit(1); 
 	}
 	newnode->date = x;
 	newnode->nest = NULL;

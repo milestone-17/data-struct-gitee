@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "test.c\\SList.c",
               "ToolTip": "D:\\code\\data-struct\\Seqlist\\test.c\\test.c\\SList.c",
               "RelativeToolTip": "test.c\\SList.c",
-              "ViewState": "AgIAAKsAAAAAAAAAAAAAALoAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADQAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-09-08T11:23:29.34Z",
               "IsPinned": true,
@@ -50,10 +50,9 @@
               "RelativeDocumentMoniker": "test.c\\test.c",
               "ToolTip": "D:\\code\\data-struct\\Seqlist\\test.c\\test.c\\test.c",
               "RelativeToolTip": "test.c\\test.c",
-              "ViewState": "AgIAACAAAAAAAAAAAAAQwEAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAADIAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-09-08T11:22:46.585Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-08T11:22:46.585Z"
             },
             {
               "$type": "Document",
@@ -63,10 +62,9 @@
               "RelativeDocumentMoniker": "test.c\\SList.h",
               "ToolTip": "D:\\code\\data-struct\\Seqlist\\test.c\\test.c\\SList.h",
               "RelativeToolTip": "test.c\\SList.h",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-09-08T08:44:16.473Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-08T08:44:16.473Z"
             }
           ]
         },
