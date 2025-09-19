@@ -38,4 +38,4 @@ void LTClean(LTNode* pos);
 //销毁
 void LTDestory(LTNode* phead);
 
-LTNode* LTFind(LTNode* phead, LTDateType x);//注意返回类型 没有函数声明
+LTNode* LTFind(LTNode* phead, LTDateType x);//注意返回类型 没有函数声明 要注意
