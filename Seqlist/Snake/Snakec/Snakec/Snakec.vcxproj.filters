@@ -18,5 +18,16 @@
     <ClCompile Include="演示代码.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="Snake.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Snake.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

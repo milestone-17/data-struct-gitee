@@ -123,7 +123,12 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Snake.c" />
+    <ClCompile Include="test.c" />
     <ClCompile Include="演示代码.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Snake.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

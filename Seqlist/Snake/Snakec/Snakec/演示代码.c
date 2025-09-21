@@ -87,5 +87,40 @@
 //	
 //}
 
-#define KEY_Press(vk) ((GetAsyncKeyState(vk)&1)?1:0)//如果真,返回1,否则0
-//实测 检测数字键
+//#define KEY_Press(vk) ((GetAsyncKeyState(vk)&1)?1:0)//如果真,返回1,否则0
+////实测 检测数字键
+//int main()
+//{
+//	
+//		if (KEY_Press(0 * 37))
+//			printf("7\n");
+//	
+//	return 0;
+//}
+//#include <locale.h>
+//int main()
+//{
+//	char* ret = setlocale(LC_ALL, NULL);
+//	printf("%s\n",ret);
+//
+//	char* loc = setlocale(LC_ALL, "");
+//	printf("%s\n", loc);
+//	
+//	return 0;
+//}
+//#include <locale.h>
+//int main() {
+//	setlocale(LC_ALL, "");
+//	char s1 = 'a';
+//	char s2 = 'b';
+//	wchar_t ws1 = L'你';
+//	wchar_t ws2 = L'好`';
+//	wchar_t ws3 = L'•';
+//
+//	printf("%c", s1);
+//	printf("%c\n", s2);
+//	wprintf(L"%lc\n", ws1);//占位符为lc,还要本地化
+//	wprintf(L"%lc\n", ws2);
+//	wprintf(L"%lc\n", ws3);
+//	return 0;
+//}
