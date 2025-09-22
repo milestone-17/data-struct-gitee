@@ -58,3 +58,14 @@ void CreatFood(psnake ps);
 void Gamerun(psnake ps);
 //蛇的移动
 void snakemove(psnake ps);
+//判断蛇的下一步是否食物
+int NextIsFood(psnake ps, pSnakeNode pn);
+//如果下一步是食物
+void EatFood(psnake ps, pSnakeNode pn);
+//下一步不是食物
+void NoFood(psnake ps, pSnakeNode pn);
+
+//撞到自己
+void KILE_BY_Self(psnake ps);
+//撞到墙
+void KILE_BY_Wall(psnake ps);

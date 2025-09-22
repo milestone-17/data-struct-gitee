@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -40,22 +40,9 @@
               "RelativeDocumentMoniker": "Snakec\\Snake.h",
               "ToolTip": "D:\\code\\data-struct\\Seqlist\\Snake\\Snakec\\Snakec\\Snake.h",
               "RelativeToolTip": "Snakec\\Snake.h",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwD0AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-09-20T13:04:47.804Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "test.c",
-              "DocumentMoniker": "D:\\code\\data-struct\\Seqlist\\Snake\\Snakec\\Snakec\\test.c",
-              "RelativeDocumentMoniker": "Snakec\\test.c",
-              "ToolTip": "D:\\code\\data-struct\\Seqlist\\Snake\\Snakec\\Snakec\\test.c",
-              "RelativeToolTip": "Snakec\\test.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-09-20T13:04:32.979Z",
               "EditorCaption": ""
             },
             {
@@ -66,9 +53,22 @@
               "RelativeDocumentMoniker": "Snakec\\Snake.c",
               "ToolTip": "D:\\code\\data-struct\\Seqlist\\Snake\\Snakec\\Snakec\\Snake.c*",
               "RelativeToolTip": "Snakec\\Snake.c*",
-              "ViewState": "AgIAAFYAAAAAAAAAAAAUwGIAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAK4AAAAAAAAAAAArwLIAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-09-20T13:04:14.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "test.c",
+              "DocumentMoniker": "D:\\code\\data-struct\\Seqlist\\Snake\\Snakec\\Snakec\\test.c",
+              "RelativeDocumentMoniker": "Snakec\\test.c",
+              "ToolTip": "D:\\code\\data-struct\\Seqlist\\Snake\\Snakec\\Snakec\\test.c",
+              "RelativeToolTip": "Snakec\\test.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-09-20T13:04:32.979Z",
               "EditorCaption": ""
             },
             {
@@ -79,10 +79,9 @@
               "RelativeDocumentMoniker": "Snakec\\\u6F14\u793A\u4EE3\u7801.c",
               "ToolTip": "D:\\code\\data-struct\\Seqlist\\Snake\\Snakec\\Snakec\\\u6F14\u793A\u4EE3\u7801.c",
               "RelativeToolTip": "Snakec\\\u6F14\u793A\u4EE3\u7801.c",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAEQAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAFkAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-09-19T05:27:26.416Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T05:27:26.416Z"
             }
           ]
         },

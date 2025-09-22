@@ -151,7 +151,7 @@ void printhelpinf0()
 	Setpos(64, 14);
 	wprintf(L"%ls", L"不能穿墙,不能咬到自己");
 	Setpos(64, 15);
-	wprintf(L"%ls", L"用 ↑.↓.←.→分别控制蛇的方向, 按F3加速, 按F4减速");
+	wprintf(L"%ls", L"用 ↑.↓.←.→分别控制蛇的方向");
 	Setpos(64, 16);
 	wprintf(L"%ls", L"按F3加速,F4减速");
 	Setpos(64, 17);
@@ -169,28 +169,118 @@ void pause()
 		Sleep(200);
 	}
 }
-void fast(psnake ps)
+void EatFood(psnake ps, pSnakeNode pn)
 {
-	while (1)
+	//头插
+	ps->_pFood->next = ps->_psnake;
+	ps->_psnake = ps->_pFood;
+	//再删除下一个节点
+	free(pn);
+	pn = NULL;
+	//再次打印蛇身
+	pSnakeNode cur = ps->_psnake;
+	while (cur)
 	{
-		if (KEY_Press(VK_F3))
-		{
+		Setpos(cur->x, cur->y);
+		wprintf(L"%lc", body);
+		cur = cur->next;
+	}
+	//再把分数打印上
+	Setpos(64, 10);
+	printf("游戏的总分数为%d", ps->_score);
+	Setpos(64, 11);
+	printf("当前单个食物的分数为%d", ps->_food_weight);
+	//再创建新的食物
+	CreatFood(ps);
 
-		}
+}
+void NoFood(psnake ps, pSnakeNode pn)
+{
+	//头插
+	pn->next = ps->_psnake;
+	ps->_psnake = pn;
+	//再删除下一个节点
+	//打印蛇身
+	pSnakeNode cur = ps->_psnake;
+	while (cur->next->next)
+	{
+		Setpos(cur->x, cur->y);
+		wprintf(L"%lc", body);
+		cur = cur->next;
+	}
+	//把最后一个节点打印成空格
+	Setpos(cur->next->x, cur->next->y);
+	printf("  ");
+	free(cur->next);
+	//把倒数第二个节点的地址置为空 
+	cur->next = NULL;
+}
+int NextIsFood(psnake ps,pSnakeNode pn)
+{
+	return (ps->_pFood->x ==pn->x && ps->_pFood->y ==pn->y);
+}
+void KILE_BY_Wall(psnake ps)
+{
+	if (ps->_psnake->x == 0 || ps->_psnake->x == 56 || ps->_psnake->y == 0 || ps->_psnake->y == 26)
+	{
+		ps->_status = KILE_BY_WALL;
+	}
+}
+void KILE_BY_Self(psnake ps)
+{
+	pSnakeNode cur = ps->_psnake->next;
+	while (cur)
+	{
+		if (cur->x == ps->_psnake->x && cur->y == ps->_psnake->y)
+			ps->_status = KILE_BY_SELF;
 	}
 }
 
 void snakemove(psnake ps)
 {
+	pSnakeNode NextNode = (pSnakeNode)malloc(sizeof(pSnakeNode));
+	if (NextNode == NULL)
+	{
+		perror("malloc");
+	}
 	//坐标
+	switch (ps->_dir)
+	{
+	case RIGHT:
+		NextNode->x = ps->_psnake->x + 2;
+		NextNode->y = ps->_psnake->y;
+		break;
 
+	case LEFT:
+		NextNode->x = ps->_psnake->x - 2;
+		NextNode->y = ps->_psnake->y;
+		break;
 
+	case UP:
+		NextNode->x = ps->_psnake->x;
+		NextNode->y = ps->_psnake->y - 1;
+		break;
+
+	case DOWN:
+		NextNode->x = ps->_psnake->x;
+		NextNode->y = ps->_psnake->y + 1;
+		break;
+	}
 	//如果下一步为食物
-
+	if (NextIsFood(ps, NextNode))
+	{
+		EatFood(ps, NextNode);
+	}
 	//如果不为食物
+	else {
+		NoFood(ps, NextNode);
+	}
+	//撞到墙
+	KILE_BY_Wall(ps);
+	//撞到自己
+	KILE_BY_Self(ps);
 }
 //游戏运行的逻辑
-
 
 void Gamerun(psnake ps)
 {
