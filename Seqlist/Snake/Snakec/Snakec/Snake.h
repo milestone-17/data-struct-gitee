@@ -43,6 +43,7 @@ typedef struct SnakeNode
 	enum DIRECTION _dir;//蛇的方向
 	enum GAME_STATUS _status;//游戏状态
 	int _food_weight;//食物分数
+	
 	int _score;//获得的分数;
 	int _sleep_time;//休息时间
 }Snake,*psnake;
@@ -69,3 +70,9 @@ void NoFood(psnake ps, pSnakeNode pn);
 void KILE_BY_Self(psnake ps);
 //撞到墙
 void KILE_BY_Wall(psnake ps);
+//游戏结束
+void Gameend(psnake ps);
+
+void Setpos(short x, short y);
+
+void EatFoodI(psnake ps, pSnakeNode pn);

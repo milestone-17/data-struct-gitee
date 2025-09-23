@@ -1,2 +1,6 @@
 ﻿  Snake.c
+  test.c
+D:\code\data-struct\Seqlist\Snake\Snakec\Snakec\test.c(17,3): warning C4013: “Gamestart”未定义；假设外部返回 int
+  演示代码.c
+  正在生成代码...
   Snakec.vcxproj -> D:\code\data-struct\Seqlist\Snake\Snakec\x64\Debug\Snakec.exe

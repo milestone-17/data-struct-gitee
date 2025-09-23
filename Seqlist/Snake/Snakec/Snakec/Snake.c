@@ -51,7 +51,7 @@ void InitSnake(psnake ps)
 	pSnakeNode cur = NULL;//不用*
 	for (int i = 0; i < 5; i++)
 	{
-		cur = (pSnakeNode)malloc(sizeof(pSnakeNode));//开辟的空间逻辑上是连续的,所以直接创起单链表  单链表逻辑上也是连续的
+		cur = (pSnakeNode)malloc(sizeof(SnakeNode));//开辟的空间逻辑上是连续的,所以直接创起单链表  单链表逻辑上也是连续的
 		if (cur == NULL)
 		{
 			perror("malloc");
@@ -110,7 +110,7 @@ again:
 	}
 	//创建食物节点
 	//先开辟空间
-	pSnakeNode pFood = (pSnakeNode)malloc(sizeof(pSnakeNode));
+	pSnakeNode pFood = (pSnakeNode)malloc(sizeof(SnakeNode));
 	pFood->x = x;
 	pFood->y = y;
 	pFood->next = NULL;
@@ -141,9 +141,9 @@ void Gamestart(psnake ps)
 	// 2.绘制地图
 	Makemap();
 	// 3.创建蛇
-	InitSnake(ps);//传ps,这样才能将创建的信息放到snake,即形参改变实参
+	InitSnake(ps);//传ps,即形参改变实参
 	// 4.创建食物
-	CreatFood(ps);//传ps,这样才能将创建的信息放到snake,即形参改变实参
+	CreatFood(ps);//传ps,即形参改变实参
 	// 5.设置游戏相关信息  已经在创建蛇设置好
 }
 void printhelpinf0()
@@ -174,9 +174,7 @@ void EatFood(psnake ps, pSnakeNode pn)
 	//头插
 	ps->_pFood->next = ps->_psnake;
 	ps->_psnake = ps->_pFood;
-	//再删除下一个节点
-	free(pn);
-	pn = NULL;
+	
 	//再次打印蛇身
 	pSnakeNode cur = ps->_psnake;
 	while (cur)
@@ -185,13 +183,19 @@ void EatFood(psnake ps, pSnakeNode pn)
 		wprintf(L"%lc", body);
 		cur = cur->next;
 	}
+	ps->_score = ps->_score + 2;
 	//再把分数打印上
 	Setpos(64, 10);
 	printf("游戏的总分数为%d", ps->_score);
 	Setpos(64, 11);
-	printf("当前单个食物的分数为%d", ps->_food_weight);
+	printf("当前单个食物的分数为%2d", ps->_food_weight);//防止游戏加速或减速,只打印一个数据,与前面的两个
+	// 生成新食物（旧食物已成为蛇头，无需释放）
+	ps->_pFood = NULL;// 标记旧食物已被吃掉
 	//再创建新的食物
 	CreatFood(ps);
+
+	// 释放预先生成的pn吃食物时用不到）
+	free(pn);
 
 }
 void NoFood(psnake ps, pSnakeNode pn)
@@ -199,7 +203,6 @@ void NoFood(psnake ps, pSnakeNode pn)
 	//头插
 	pn->next = ps->_psnake;
 	ps->_psnake = pn;
-	//再删除下一个节点
 	//打印蛇身
 	pSnakeNode cur = ps->_psnake;
 	while (cur->next->next)
@@ -210,7 +213,7 @@ void NoFood(psnake ps, pSnakeNode pn)
 	}
 	//把最后一个节点打印成空格
 	Setpos(cur->next->x, cur->next->y);
-	printf("  ");
+	wprintf(L"  ");
 	free(cur->next);
 	//把倒数第二个节点的地址置为空 
 	cur->next = NULL;
@@ -233,12 +236,13 @@ void KILE_BY_Self(psnake ps)
 	{
 		if (cur->x == ps->_psnake->x && cur->y == ps->_psnake->y)
 			ps->_status = KILE_BY_SELF;
+		cur = cur->next;
 	}
 }
 
 void snakemove(psnake ps)
 {
-	pSnakeNode NextNode = (pSnakeNode)malloc(sizeof(pSnakeNode));
+	pSnakeNode NextNode = (pSnakeNode)malloc(sizeof(SnakeNode));//malloc参数是开辟节点,而不是节点指针
 	if (NextNode == NULL)
 	{
 		perror("malloc");
@@ -283,7 +287,7 @@ void snakemove(psnake ps)
 //游戏运行的逻辑
 
 void Gamerun(psnake ps)
-{
+{ 
 	//打印帮助信息
 	printhelpinf0();
 
@@ -303,7 +307,7 @@ void Gamerun(psnake ps)
 
 		else if (KEY_Press(VK_RIGHT) && ps->_dir != LEFT)
 			ps->_dir = RIGHT;
-
+		
 		else if (KEY_Press(VK_LEFT) && ps->_dir != RIGHT)
 			ps->_dir = LEFT;
 
@@ -334,6 +338,28 @@ void Gamerun(psnake ps)
 				ps->_food_weight -= 2;
 			}
 		}
+		//注意移动需要睡眠
+		Sleep(ps->_sleep_time);
 		snakemove(ps);
 	} while (ps->_status == OK);
+}
+
+//游戏结束
+void Gameend(psnake ps)
+{
+	switch (ps->_status)
+	{
+	case KILE_BY_SELF:
+		Setpos(15, 13);
+		printf("你撞到自己,游戏结束");
+			break;
+	case KILE_BY_WALL:
+		Setpos(15, 12);
+		printf("你撞到墙");
+		break;
+	case END_BY_NORMAL:
+		Setpos(15, 13);
+		printf("你正常退出游戏");
+		break;
+	}
 }
