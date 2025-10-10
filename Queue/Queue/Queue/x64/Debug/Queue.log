@@ -1,0 +1,15 @@
+﻿  Queue.c
+D:\code\data-struct\Queue\Queue\Queue\Queue.c(1,10): warning C4067: 预处理器指令后有意外标记 - 应输入换行符
+D:\code\data-struct\Queue\Queue\Queue\Queue.h(2,10): warning C4067: 预处理器指令后有意外标记 - 应输入换行符
+  (编译源文件“Queue.c”)
+  
+D:\code\data-struct\Queue\Queue\Queue\Queue.h(3,10): warning C4067: 预处理器指令后有意外标记 - 应输入换行符
+  (编译源文件“Queue.c”)
+  
+D:\code\data-struct\Queue\Queue\Queue\Queue.h(4,10): warning C4067: 预处理器指令后有意外标记 - 应输入换行符
+  (编译源文件“Queue.c”)
+  
+D:\code\data-struct\Queue\Queue\Queue\Queue.h(5,10): warning C4067: 预处理器指令后有意外标记 - 应输入换行符
+  (编译源文件“Queue.c”)
+  
+  Queue.vcxproj -> D:\code\data-struct\Queue\Queue\x64\Debug\Queue.exe

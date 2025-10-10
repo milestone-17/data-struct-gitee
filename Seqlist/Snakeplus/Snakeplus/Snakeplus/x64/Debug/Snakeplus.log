@@ -1,0 +1,31 @@
+﻿  Snakeplus.c
+  test.c
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.h(15,21): error C2001: 常量中有换行符
+  (编译源文件“Snakeplus.c”)
+  
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.c(175,6): error C2039: "_pFood": 不是 "SnakeNode" 的成员
+      D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.h(41,16):
+      参见“SnakeNode”的声明
+  
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.c(176,20): error C2039: "_pFood": 不是 "SnakeNode" 的成员
+      D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.h(41,16):
+      参见“SnakeNode”的声明
+  
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.c(193,6): error C2039: "_pFood": 不是 "SnakeNode" 的成员
+      D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.h(41,16):
+      参见“SnakeNode”的声明
+  
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.c(223,14): error C2039: "_pFood": 不是 "SnakeNode" 的成员
+      D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.h(41,16):
+      参见“SnakeNode”的声明
+  
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.c(223,40): error C2039: "_pFood": 不是 "SnakeNode" 的成员
+      D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.h(41,16):
+      参见“SnakeNode”的声明
+  
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.c(223,2): warning C4033: “NextIsFood”必须返回值
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\Snakeplus.h(15,21): error C2001: 常量中有换行符
+  (编译源文件“test.c”)
+  
+D:\code\data-struct\Seqlist\Snakeplus\Snakeplus\Snakeplus\test.c(17,3): warning C4013: “Gamestart”未定义；假设外部返回 int
+  正在生成代码...
