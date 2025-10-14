@@ -33,8 +33,12 @@
       "DocumentGroups": [
         {
           "DockedHeight": 162,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 4,
@@ -43,8 +47,7 @@
               "ToolTip": "C:\\Users\\WD\\Desktop\\newc\u002B\u002Bfile.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-09-07T02:47:17.392Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-07T02:47:17.392Z"
             },
             {
               "$type": "Document",
@@ -56,8 +59,7 @@
               "RelativeToolTip": "Seqlist\\test.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-09-07T02:11:03.863Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-07T02:11:03.863Z"
             },
             {
               "$type": "Document",
@@ -69,8 +71,7 @@
               "RelativeToolTip": "Seqlist\\SeqList.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-09-05T12:02:29.896Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-05T12:02:29.896Z"
             },
             {
               "$type": "Document",
@@ -82,8 +83,7 @@
               "RelativeToolTip": "Seqlist\\contacts.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-09-07T02:09:38.094Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-07T02:09:38.094Z"
             },
             {
               "$type": "Document",
@@ -95,8 +95,7 @@
               "RelativeToolTip": "Seqlist\\Contacts.h",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-09-07T02:09:08.265Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-07T02:09:08.265Z"
             },
             {
               "$type": "Document",
@@ -115,16 +114,6 @@
         },
         {
           "DockedHeight": 53,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            }
-          ]
-        },
-        {
-          "DockedHeight": 25,
           "SelectedChildIndex": -1,
           "Children": [
             {

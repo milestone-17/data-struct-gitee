@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\data-struct\\HP\\HP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D463BADF-CEEB-4324-867B-CCE6946BF880}|HP\\HP.vcxproj|D:\\code\\data-struct\\HP\\HP\\HP\\HP.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D463BADF-CEEB-4324-867B-CCE6946BF880}|HP\\HP.vcxproj|solutionrelative:HP\\HP.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HP.h",
+              "DocumentMoniker": "D:\\code\\data-struct\\HP\\HP\\HP\\HP.h",
+              "RelativeDocumentMoniker": "HP\\HP.h",
+              "ToolTip": "D:\\code\\data-struct\\HP\\HP\\HP\\HP.h",
+              "RelativeToolTip": "HP\\HP.h",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-14T14:43:33.216Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 863,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
