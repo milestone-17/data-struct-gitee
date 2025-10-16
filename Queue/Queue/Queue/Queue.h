@@ -11,7 +11,7 @@ typedef struct QueueNode
 	QDType val;
 }QNode;
 ////初始化
-//void QInit(QNode**pst);
+//void QInit(QNode**pst); 二级指针原因:函数内部需要修改指针本身的指向（让 pst 指向新创建的节点）,所以要传结构体指针的指针
 ////销毁
 //void QDestory(QNode** pst);
 ////插入

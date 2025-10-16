@@ -38,8 +38,7 @@
               "RelativeToolTip": "Queue\\test.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-10-10T04:29:05.384Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-10T04:29:05.384Z"
             },
             {
               "$type": "Document",
@@ -49,7 +48,7 @@
               "RelativeDocumentMoniker": "Queue\\Queue.c",
               "ToolTip": "D:\\code\\data-struct\\Queue\\Queue\\Queue\\Queue.c",
               "RelativeToolTip": "Queue\\Queue.c",
-              "ViewState": "AgIAACgAAAAAAAAAAAAIwDEAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-10-10T04:28:56.246Z",
               "EditorCaption": ""
@@ -62,7 +61,7 @@
               "RelativeDocumentMoniker": "Queue\\Queue.h",
               "ToolTip": "D:\\code\\data-struct\\Queue\\Queue\\Queue\\Queue.h",
               "RelativeToolTip": "Queue\\Queue.h",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAACcAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAIwC8AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-10-10T04:19:51.141Z",
               "EditorCaption": ""

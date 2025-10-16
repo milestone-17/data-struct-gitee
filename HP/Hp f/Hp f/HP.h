@@ -26,9 +26,10 @@ bool HPEmptry(HP* pst);
 //求size 
 int HPSize(HP* pst);
 //向上调整算法
-void AdUp(HPDType x, int child);//此处不传结构体指针,后续有作用
+void AdUp(HPDType*  x, int child);//此处不传结构体指针,后续有作用
 //向下调整算法 
-void AdDn(HPDType x, int child);
+void AdDn(HPDType* arr, int n, int parent);
 //判空
 bool HPEmptry(HP* pst);
+void swap(HPDType* p1, HPDType* p2);
 
