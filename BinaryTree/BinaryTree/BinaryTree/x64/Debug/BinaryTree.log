@@ -1,0 +1,4 @@
+﻿  test.c
+D:\code\data-struct\BinaryTree\BinaryTree\BinaryTree\test.c(81,3): warning C4098: “NodeNum2”:“void”函数返回值
+D:\code\data-struct\BinaryTree\BinaryTree\BinaryTree\test.c(104,1): warning C4715: “TreeHigh”: 不是所有的控件路径都返回值
+  BinaryTree.vcxproj -> D:\code\data-struct\BinaryTree\BinaryTree\x64\Debug\BinaryTree.exe
