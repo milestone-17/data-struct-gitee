@@ -1,10 +1,11 @@
-#include <stdio.h>
+ï»¿#include <stdio.h>
 #include <stdlib.h>
-//ÊµÏÖÁ´Ê½¶ş²æÊ÷
+#include <math.h>
+//å®ç°é“¾å¼äºŒå‰æ ‘
 typedef struct BinaryTree
 {
-	struct BinaryTree* left;//Ö¸Ïò×ó½ÚµãµÄº¢×Ó
-	struct BinaryTree* right;//Ö¸ÏòÓÒ½ÚµãµÄº¢×Ó
+	struct BinaryTree* left;//æŒ‡å‘å·¦èŠ‚ç‚¹çš„å­©å­
+	struct BinaryTree* right;//æŒ‡å‘å³èŠ‚ç‚¹çš„å­©å­
 	int val;
 }BTree;
 //void ByNode(int x, BTree** Tree)
@@ -12,7 +13,7 @@ typedef struct BinaryTree
 //	BTree** temp = (BTree*)malloc(sizeof(BTree));
 //	(*temp)->val = x;
 //	(*temp)->left = NULL;
-//	(*temp)->right = NULL;//*ÌåÓı->µÄÓÅÏÈ¼¶²»Í¬,ËùÒÔÒª¼ÓÀ¨ºÅ
+//	(*temp)->right = NULL;//*ä½“è‚²->çš„ä¼˜å…ˆçº§ä¸åŒ,æ‰€ä»¥è¦åŠ æ‹¬å·
 //	Tree = temp;
 //
 //}
@@ -27,7 +28,7 @@ BTree* ByNode(int x)
 	newnode->val = x;
 	newnode->left = NULL;
 	newnode->right = NULL;
-	return newnode;//·µ»ØÖµÄ¾°å,²»ÓÃ¶ş¼¶Ö¸Õë
+	return newnode;//è¿”å›å€¼æœ¨æ¿,ä¸ç”¨äºŒçº§æŒ‡é’ˆ
 }
 void frontroot(BTree* root)
 {
@@ -37,7 +38,7 @@ void frontroot(BTree* root)
 		return;
 	}
 	printf("%d ",root->val);
-	frontroot(root->left);//×î´óµÄ×ó×ÓÊ÷È«²¿·ÃÎÊÍê,µİ¹é²Å»á»Øµ½µÚÒ»´ÎÓÉmainº¯Êı½øÈëµ½´Ëº¯ÊıµÄÎ»ÖÃ,È»ºóÈ¥·ÃÎÊÓÒ×ÓÊ÷
+	frontroot(root->left);//æœ€å¤§çš„å·¦å­æ ‘å…¨éƒ¨è®¿é—®å®Œ,é€’å½’æ‰ä¼šå›åˆ°ç¬¬ä¸€æ¬¡ç”±mainå‡½æ•°è¿›å…¥åˆ°æ­¤å‡½æ•°çš„ä½ç½®,ç„¶åå»è®¿é—®å³å­æ ‘
 	frontroot(root->right);
 }
 void midroot(BTree* root)
@@ -47,7 +48,7 @@ void midroot(BTree* root)
 		printf("N ");
 		return;
 	}
-	midroot(root->left);//×î´óµÄ×ó×ÓÊ÷È«²¿·ÃÎÊÍê,µİ¹é²Å»á»Øµ½µÚÒ»´ÎÓÉmainº¯Êı½øÈëµ½´Ëº¯ÊıµÄÎ»ÖÃ,È»ºóÈ¥·ÃÎÊ¸ù
+	midroot(root->left);//æœ€å¤§çš„å·¦å­æ ‘å…¨éƒ¨è®¿é—®å®Œ,é€’å½’æ‰ä¼šå›åˆ°ç¬¬ä¸€æ¬¡ç”±mainå‡½æ•°è¿›å…¥åˆ°æ­¤å‡½æ•°çš„ä½ç½®,ç„¶åå»è®¿é—®æ ¹
 	printf("%d ",root->val);
 	midroot(root->right);
 }
@@ -58,14 +59,15 @@ void lastroot(BTree* root)
 		printf("N ");
 		return;
 	}
-	lastroot(root->left);//×î´óµÄ×ó×ÓÊ÷È«²¿·ÃÎÊÍê,µİ¹é²Å»á»Øµ½µÚÒ»´ÎÓÉmainº¯Êı½øÈëµ½´Ëº¯ÊıµÄÎ»ÖÃ,È»ºóÈ¥·ÃÎÊÓÒ×ÓÊ÷
+	lastroot(root->left);//æœ€å¤§çš„å·¦å­æ ‘å…¨éƒ¨è®¿é—®å®Œ,é€’å½’æ‰ä¼šå›åˆ°ç¬¬ä¸€æ¬¡ç”±mainå‡½æ•°è¿›å…¥åˆ°æ­¤å‡½æ•°çš„ä½ç½®,ç„¶åå»è®¿é—®å³å­æ ‘
 	lastroot(root->right);
 	printf("%d ", root->val);
 }
 int NodeNum1(BTree* root)
 {
-	static int size = 0;
-	if (root = NULL)
+	static int size = 0;//ä½†åªä¼šåœ¨å¼€å§‹çš„æ—¶å€™åˆå§‹åŒ–ä¸€æ¬¡,æ±‚å¤šæ¬¡èŠ‚ç‚¹æ—¶,ä¼šåœ¨ä¸Šä¸€æ¬¡çš„åŸºç¡€ä¸Šè¿›è¡Œç´¯åŠ 
+	//æ­¤å¤„æ˜¯ä½¿ç”¨å‰åºè¿›è¡Œéå†
+	if (root == NULL)
 		return 0;
 	else
 		size++;
@@ -73,16 +75,24 @@ int NodeNum1(BTree* root)
 	NodeNum1(root->right);
 	return size;
 }
-int *size = 0;
-void NodeNum2(BTree* root)
+int NodeNum2(BTree* root)
+{
+	//ç©ºè¿”å›0
+	//ä¸ä¸ºç©º,è¿”å›å·¦å­æ ‘åŠ å³å­æ ‘å†åŠ ä¸€
+	if (root == NULL)
+		return 0;
+	return NodeNum2(root->left) + NodeNum2(root->right) + 1;
+}
+void NodeNum3(BTree* root,int *size)
 {
 	
-	if (root = NULL)
+	if (root == NULL)
 		return 0;
 	else
-		(*size++);
-	NodeNum2(root->left);
-	NodeNum2(root->right);
+		//æ³¨æ„ä¼˜å…ˆçº§,æ‰“ä¸Šæ‹¬å·
+		(*size)++;
+	NodeNum3(root->left,size);
+	NodeNum3(root->right,size);
 }
 int Treeleaf(BTree* root)
 {
@@ -94,22 +104,43 @@ int Treeleaf(BTree* root)
 }
 int TreeHigh(BTree* root)
 {
-	//Êı¾İ²»¶àµÄÇé¿öÏÂ¿ÉÒÔ,¶àµÄ»°,×ó×ÓÊ÷ÓëÓÒ×ÓÊ÷µÄ¸öÊıÃ»ÓĞ´æ×Å,»á¶à´Îµ÷ÓÃ,Ò¶×Ó×îÃ÷ÏÔ
+	//æ•°æ®ä¸å¤šçš„æƒ…å†µä¸‹å¯ä»¥,å¤šçš„è¯,å·¦å­æ ‘ä¸å³å­æ ‘çš„ä¸ªæ•°æ²¡æœ‰å­˜ç€,ä¼šå¤šæ¬¡è°ƒç”¨,å¶å­æœ€æ˜æ˜¾
 	if (root == NULL)
 		return 0;
 	if (root->left == NULL && root->right == NULL)
 		return 1;
-	return (TreeHigh(root->left) > TreeHigh(root->right) ? TreeHigh(root->left) + 1 : TreeHigh(root->right) + 1);
+	/*return (TreeHigh(root->left) > TreeHigh(root->right) ? TreeHigh(root->left) + 1 : TreeHigh(root->right) + 1);*/
+	//è§£å†³æ–¹æ³•ä¸€:å°†å·¦å­æ ‘ä¸å³å­æ ‘å­˜èµ·æ¥TreeHigh(root->left) > TreeHigh(root->right)
+	int left = TreeHigh(root->left);
+	int right = TreeHigh(root->right);
+	//å¦‚æœleft == right,åˆ™éšæœºè¿”å›ä¸€ä¸ª
+	//return (left > right ? left + 1 : right + 1);
+	//è§£å†³æ–¹æ³•äºŒ;ä½¿ç”¨fmaxå‡½æ•°
+	return fmax(TreeHigh(root->left), TreeHigh(root->right)) + 1;//è¦ä½¿ç”¨å¤´æ–‡ä»¶:math.h
+}
 
+int BTreeKSize(BTree*root,int x)
+{
+	int y = x;
+	if (root == NULL)
+		return 0;
+	else
+		size++;
+
+	BTreeKSize(root->left, y);
+	BTreeKSize(root->right, y);
+	x--;
+
+	
 }
 int main()
 {
-//	BTree* node1 = NULL;//´´½¨¶ş²æÊ÷µÄ½á¹¹Ìå
-//	BTree* node2 = 0;//´´½¨¶ş²æÊ÷µÄ½á¹¹Ìå
-//	BTree* node3 = 0;//´´½¨¶ş²æÊ÷µÄ½á¹¹Ìå
-//	BTree* node4 = 0;//´´½¨¶ş²æÊ÷µÄ½á¹¹Ìå
-//	BTree* node5 = 0;//´´½¨¶ş²æÊ÷µÄ½á¹¹Ìå
-//	BTree* node6 = 0;//´´½¨¶ş²æÊ÷µÄ½á¹¹Ìå
+//	BTree* node1 = NULL;//åˆ›å»ºäºŒå‰æ ‘çš„ç»“æ„ä½“
+//	BTree* node2 = 0;//åˆ›å»ºäºŒå‰æ ‘çš„ç»“æ„ä½“
+//	BTree* node3 = 0;//åˆ›å»ºäºŒå‰æ ‘çš„ç»“æ„ä½“
+//	BTree* node4 = 0;//åˆ›å»ºäºŒå‰æ ‘çš„ç»“æ„ä½“
+//	BTree* node5 = 0;//åˆ›å»ºäºŒå‰æ ‘çš„ç»“æ„ä½“
+//	BTree* node6 = 0;//åˆ›å»ºäºŒå‰æ ‘çš„ç»“æ„ä½“
 //
 //	ByNode(1, &node1);
 //	ByNode(2, &node2);
@@ -135,25 +166,37 @@ int main()
 	node4->left = node5;
 	node4->right = node6;
 
-	//Ç°Ğò
+	//å‰åº
 	frontroot(node1);
 	printf("\n");
-	//ÖĞĞò
+	//ä¸­åº
 	midroot(node1);
 	printf("\n");
-	//ºóĞø
+	//åç»­
 	lastroot(node1);
 	printf("\n");
-	//Çó½ÚµãÊı
-	//NodeNum1(node1);
-	//printf("%d", *size);
-	 
-	//ÇóÒ¶×Ó¸öÊı
-	int leaf = Treeleaf(node1);
-	printf("leaf:%d", leaf);
-	//Çó¶ş²æÊ÷µÄ¸ß¶È
-	int high = TreeHigh(node1);
-	printf("high:%d", high);
+	//æ±‚èŠ‚ç‚¹æ•°
+	int size1 = NodeNum1(node1);
+	printf("size1:%d\n", size1);
 	
+
+	int size2 = NodeNum2(node1);
+	printf("size2:%d\n", size2);
+	
+	int size = 0;
+	NodeNum3(node1,&size);
+	printf("size3:%d\n", size);
+
+	//æ±‚å¶å­ä¸ªæ•°
+	int leaf = Treeleaf(node1);
+	printf("leaf:%d\n", leaf);
+	//æ±‚äºŒå‰æ ‘çš„é«˜åº¦
+	int high = TreeHigh(node1);
+	printf("high:%d\n", high);
+	//â¼†å‰æ ‘ç¬¬kå±‚èŠ‚ç‚¹æ•°
+	int k = 0;
+	scanf("%d", k);
+	int KSize = BTreeKSize(node1,k);
+		
 	return 0;
 };
