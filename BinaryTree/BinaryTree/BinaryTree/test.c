@@ -1,4 +1,6 @@
-﻿#include <stdio.h>
+﻿#define _CRT_SECURE_NO_WARNINGS 1
+
+#include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
 //实现链式二叉树
@@ -10,12 +12,16 @@ typedef struct BinaryTree
 }BTree;
 //void ByNode(int x, BTree** Tree)
 //{
-//	BTree** temp = (BTree*)malloc(sizeof(BTree));
+//	BTree** temp = (BTree**)malloc(sizeof(BTree*));
+//	if (*temp == NULL)
+//	{
+//		perror("malloc");
+//		return;
+//	}
 //	(*temp)->val = x;
 //	(*temp)->left = NULL;
 //	(*temp)->right = NULL;//*体育->的优先级不同,所以要加括号
 //	Tree = temp;
-//
 //}
 BTree* ByNode(int x)
 {
@@ -87,7 +93,7 @@ void NodeNum3(BTree* root,int *size)
 {
 	
 	if (root == NULL)
-		return 0;
+		return ;
 	else
 		//注意优先级,打上括号
 		(*size)++;
@@ -118,42 +124,72 @@ int TreeHigh(BTree* root)
 	//解决方法二;使用fmax函数
 	return fmax(TreeHigh(root->left), TreeHigh(root->right)) + 1;//要使用头文件:math.h
 }
-
-int BTreeKSize(BTree*root,int x)
+int BTreeKSize(BTree*root,int k)
 {
-	int y = x;
-	if (root == NULL)
+	if (root == NULL)//注意不要打错了符号 = 与==
 		return 0;
+	if (k == 1)
+	{
+		return 1;
+	}
+	return (BTreeKSize(root->left, k - 1) + BTreeKSize(root->right, k - 1));
+}
+BTree* TreeXNode(BTree*root,int x)
+{
+	//前序遍历
+	if (root == NULL)
+		return NULL;
+	if (root->val == x)
+		return root;
+	//TreeXNode(root->left, x)
+	//TreeXNode(root->right, x)
+	//S上面这种写法可能出现没有返回值的情况,即二叉树中没有节点的值为x,无法返回
+	BTree * rootl =  TreeXNode(root->left, x);
+	if (rootl)
+		return rootl;
+	BTree* rootr = TreeXNode(root->right, x);
+	if (rootr)
+		return rootr;
+	 //可改写为
+	//return (TreeXNode(root->right, x));
+		return NULL;
+}
+void BinaryTreeDestory(BTree** root)
+{
+	//该方法是前序遍历,但会出现根为空,却去传左右节点的情况,无法做到
+	/*if (*root == NULL)
+		return;
 	else
-		size++;
+	{
+		*root = NULL;
+	} */
 
-	BTreeKSize(root->left, y);
-	BTreeKSize(root->right, y);
-	x--;
-
+	//BinaryTreeDestory(&(*root->left));//还是优先级问题
+	//BinaryTreeDestory(&(*root->right));
+	/*BinaryTreeDestory(&((*root)->left));
+	BinaryTreeDestory(&((*root)->right));*/
+	if (*root == NULL)
+		return;
+	BinaryTreeDestory(&((*root)->left));
+	BinaryTreeDestory(&((*root)->right));
+	*root == NULL;
 	
 }
 int main()
 {
-//	BTree* node1 = NULL;//创建二叉树的结构体
-//	BTree* node2 = 0;//创建二叉树的结构体
-//	BTree* node3 = 0;//创建二叉树的结构体
-//	BTree* node4 = 0;//创建二叉树的结构体
-//	BTree* node5 = 0;//创建二叉树的结构体
-//	BTree* node6 = 0;//创建二叉树的结构体
+	//BTree* node1 = 1;//创建二叉树的结构体
+	//BTree* node2 = 1;//创建二叉树的结构体
+	//BTree* node3 = 1;//创建二叉树的结构体
+	//BTree* node4 = 1;//创建二叉树的结构体
+	//BTree* node5 = 1;//创建二叉树的结构体
+	//BTree* node6 = 1;//创建二叉树的结构体
 //
-//	ByNode(1, &node1);
-//	ByNode(2, &node2);
-//	ByNode(3, &node3);
-//	ByNode(4, &node4);
-//	ByNode(5, &node5);
-//	ByNode(6, &node6);
-//
-//	node1->left = node2;
-//	node1->right = node4;
-//	node2->left = node3;
-//	node4->left = node5;
-//	node4->right = node6;
+	/*ByNode(1, &node1);
+	ByNode(2, &node2);
+	ByNode(3, &node3);
+	ByNode(4, &node4);
+	ByNode(5, &node5);
+	ByNode(6, &node6);*/
 	BTree* node1 = ByNode(1);
 	BTree* node2 = ByNode(2);
 	BTree* node3 = ByNode(3);
@@ -195,8 +231,17 @@ int main()
 	printf("high:%d\n", high);
 	//⼆叉树第k层节点数
 	int k = 0;
-	scanf("%d", k);
-	int KSize = BTreeKSize(node1,k);
-		
+	scanf("%d",&k);
+	int ksize = BTreeKSize(node1,k);
+	printf("K size:%d\n",ksize);
+	
+	//求二叉树中为x值的节点
+	int x = 0;
+	scanf("%d", &x);
+	BTree* ret = TreeXNode(node1, x);
+	printf(("%d\n"),ret->val);
+
+	//二叉树的销毁
+	BinaryTreeDestory(&node1);//改变指针的指向,传二级指针
 	return 0;
 };
