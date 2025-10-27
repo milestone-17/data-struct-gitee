@@ -3,8 +3,8 @@
 #include <assert.h>
 #include <stdbool.h>
 #include <stdlib.h>
-typedef int HPDType;
 //创建结构体
+typedef int HPDType;
 typedef struct HPDate
 {
     HPDType* arr;

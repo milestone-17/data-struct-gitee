@@ -21,23 +21,26 @@ void HPTest1()
 }
 void HPSort(HPDType* arr, int n)
 {
-	//方法一
-	/*for (int i = 0; i < n; i++)
+	//HP hp;
+	//int x = 0;
+	//for (int i = 0; i < n; i++)
+	//{
+	//	HPPush(&hp, arr[i]);//其中插入包含的向上调整算法要是建立大堆的
+	//}
+	//while (!HPEmptry(&hp))
+	//{
+	//	arr[x++] = HPTop(&hp);
+	//	HPPop(&hp);
+	//}
+	//HPDestory(&hp);
+	for (int i = n-1; i >=0 ; i--)
 	{
-		AdUp(arr,i );
+		AdUp(arr, i);
 	}
-	int end = n - 1;
-	while (end > 0)
+	for (int i = n-1;i>0;i--)
 	{
-		swap(&arr[0], &arr[end]);
-		AdDn(arr, end, 0);
-		end--;
-	}*/
-	//方法二
-	int end = (n - 1 - 1) / 2;//最后的孩子下标为n-1,则它父母为n-1-1再整体除2
-	while (end--)
-	{
-		AdDn(arr, n, end);
+		swap(&arr[0], &arr[i-1]);
+		AdDn(arr, i, 0);
 	}
 }
 void HPTest2()
@@ -59,66 +62,58 @@ void HPTest2()
 
 void CreatNum()
 {
-	srand((unsigned)time(NULL));
-	int n = 100000;
-	//为了检验是否为最大,可以自己先随机生成,再手动更改,创建最大的k个数
+	//生成随机种子
+	srand((unsigned int)time(NULL));
+	//打开文件
 	FILE* pf = fopen("test.txt", "w");
 	if (pf == NULL)
 	{
-		perror("fopen");
-		// 因为函数返回值是void，所以这里不能return 1，可直接返回
-		return;
+		perror("pf");
+		exit(1);
 	}
-	for (int i = 0; i < n; i++)
+	for (int i = 0; i < 1000000; i++)
 	{
-		int a = (rand()+i)%10000;//i 每次都会变,可以尽可能减少重复数
-		// 写入生成的随机数a，而不是固定的5
-		fprintf(pf, "%d\n", a);
+		int x = rand() % 100000000;
+		fprintf(pf, "%d\n", x);
 	}
-	// 关闭文件，确保数据写入文件
-	fclose(pf);
 }
 void TopK()
 {
-	int k = 0;
-	printf("请打印你要查找k个最大的数\n");
+	int k;
+	printf("输入你要查找的k个大的数\n");
 	scanf_s("%d", &k);
-	FILE* pf = fopen("test.txt", "r");
-	if (pf == NULL)
+	//k是动态输入,只能malloc
+	int* a = (int*)malloc(sizeof(int) * k);
+	if (a == NULL)
 	{
-		perror("fopen");
-		// 因为函数返回值是void，所以这里不能return 1，可直接返回
+		perror("malloc");
 		return;
 	}
-	//因为k是未定的,所以使用动态开辟空间较好
-	int* Maxk = (int*)malloc(sizeof(int) * k);
-	for(int i = 0;i<k;i++)
+	//将前k个数据写入数组中
+	for (int i = 0; i < k; i++)
 	{
-		fscanf_s(pf, "%d",&Maxk[i]);
+		fscanf_s("pf", "%d", &a[i]);
 	}
-
-	int end = (k - 1 - 1) / 2;
+	//调整大小
+	int end = (k - 1 - 1) / 2;//与前面向下调整算法一样
 	while (end--)
 	{
-		AdDn(Maxk, k, end);
+		AdDn(a, k, end);
 	}
-	//for (int i = 0; i < k; i++)
-	//	//printf("%d ", *Maxk[i]);//Maxk[i] *(Maxk+i)  所以不用解引用,数组也一样
-	//	printf("%d ", Maxk[i]);//Maxk[i] *(Maxk+i)  所以不用解引用,数组也一样
 	int x = 0;
-	
-	while ( (fscanf_s(pf, "%d", &x) != EOF))//传递的应该为int* 即&x
+	//fscanf读取数据会不断移动光标, 所以可以直接接着读
+	while ((fscanf_s("pf", "%d", &x) != EOF))
 	{
-		if (x > Maxk[0])
+		if (x > a[0])
 		{
-			swap(&x, &Maxk[0]);
-
-			AdDn(Maxk, k, 0);
+			swap(&x,&a[0]);
+			AdDn(a, k, 0);//只变换了一个数据,使用一次向下调整算法即可
 		}
 	}
-	fclose(pf);
 	for (int i = 0; i < k; i++)
-		printf("%d  ", Maxk[i]);
+		printf("%d\n", a[i]);
+	fclose("pf");
+	
 
 }
 void HPTest3()

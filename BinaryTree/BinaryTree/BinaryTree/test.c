@@ -156,24 +156,26 @@ BTree* TreeXNode(BTree*root,int x)
 }
 void BinaryTreeDestory(BTree** root)
 {
-	//该方法是前序遍历,但会出现根为空,却去传左右节点的情况,无法做到
-	/*if (*root == NULL)
-		return;
-	else
-	{
-		*root = NULL;
-	} */
-
-	//BinaryTreeDestory(&(*root->left));//还是优先级问题
-	//BinaryTreeDestory(&(*root->right));
-	/*BinaryTreeDestory(&((*root)->left));
-	BinaryTreeDestory(&((*root)->right));*/
+	//使用后序遍历
 	if (*root == NULL)
 		return;
-	BinaryTreeDestory(&((*root)->left));
-	BinaryTreeDestory(&((*root)->right));
-	*root == NULL;
-	
+	BinaryTreeDestory((*root)->left));
+	BinaryTreeDestory((*root)->right));
+	*root = NULL;
+}
+void LevelOrder(BTree* root)
+{
+	QEInit(&qe);
+	QEPush(&qe,root);
+	while(QEEmptert(&qe))
+	{
+		BTree* froot = QEFront(&qe);
+		QEPop(&qe);
+		if (froot->left);
+			QPush(&qe, root->left);
+		if(froot->right)
+			QPush(&qe,root->right)
+	}
 }
 int main()
 {
@@ -240,6 +242,9 @@ int main()
 	scanf("%d", &x);
 	BTree* ret = TreeXNode(node1, x);
 	printf(("%d\n"),ret->val);
+
+	//层序遍历
+	LevelOrder(node1);
 
 	//二叉树的销毁
 	BinaryTreeDestory(&node1);//改变指针的指向,传二级指针

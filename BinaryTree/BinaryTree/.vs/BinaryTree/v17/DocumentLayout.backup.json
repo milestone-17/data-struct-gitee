@@ -3,14 +3,34 @@
   "WorkspaceRootPath": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B2113C66-053F-41DD-90CE-CB43911F91EE}|BinaryTree\\BinaryTree.vcxproj|D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B2113C66-053F-41DD-90CE-CB43911F91EE}|BinaryTree\\BinaryTree.vcxproj|solutionrelative:BinaryTree\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BinaryTree\\BinaryTree.vcxproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\WD\\Desktop\\newc\u002B\u002Bfile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj.filters||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BinaryTree\\BinaryTree.vcxproj.filters||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BinaryTree\\BinaryTree.vcxproj.user||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\Queue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BinaryTree\\Queue.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BinaryTree\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BinaryTree\\Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\WD\\Desktop\\newc\u002B\u002Bfile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -20,7 +40,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -28,33 +48,100 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BinaryTree.vcxproj",
+              "DocumentMoniker": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj",
+              "RelativeDocumentMoniker": "BinaryTree\\BinaryTree.vcxproj",
+              "ToolTip": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj",
+              "RelativeToolTip": "BinaryTree\\BinaryTree.vcxproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000698|",
+              "WhenOpened": "2025-10-27T11:16:09.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BinaryTree.vcxproj.user",
+              "DocumentMoniker": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj.user",
+              "RelativeDocumentMoniker": "BinaryTree\\BinaryTree.vcxproj.user",
+              "ToolTip": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj.user",
+              "RelativeToolTip": "BinaryTree\\BinaryTree.vcxproj.user",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003464|",
+              "WhenOpened": "2025-10-27T11:16:01.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "BinaryTree.vcxproj.filters",
+              "DocumentMoniker": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj.filters",
+              "RelativeDocumentMoniker": "BinaryTree\\BinaryTree.vcxproj.filters",
+              "ToolTip": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\BinaryTree.vcxproj.filters",
+              "RelativeToolTip": "BinaryTree\\BinaryTree.vcxproj.filters",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-27T11:15:48.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Queue.h",
+              "DocumentMoniker": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\Queue.h",
+              "RelativeDocumentMoniker": "BinaryTree\\Queue.h",
+              "ToolTip": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\Queue.h",
+              "RelativeToolTip": "BinaryTree\\Queue.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-27T03:48:21.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Queue.c",
+              "DocumentMoniker": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\Queue.c",
+              "RelativeDocumentMoniker": "BinaryTree\\Queue.c",
+              "ToolTip": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\Queue.c",
+              "RelativeToolTip": "BinaryTree\\Queue.c",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-27T03:48:15.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "newc\u002B\u002Bfile.cpp",
               "DocumentMoniker": "C:\\Users\\WD\\Desktop\\newc\u002B\u002Bfile.cpp",
               "ToolTip": "C:\\Users\\WD\\Desktop\\newc\u002B\u002Bfile.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-10-20T03:29:23.441Z"
+              "WhenOpened": "2025-10-20T03:29:23.441Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "stdio.h",
               "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
               "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
               "ViewState": "AgIAADgEAAAAAAAAAAAkwEoEAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-10-20T03:28:31.823Z"
+              "WhenOpened": "2025-10-20T03:28:31.823Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "test.c",
               "DocumentMoniker": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\test.c",
               "RelativeDocumentMoniker": "BinaryTree\\test.c",
               "ToolTip": "D:\\code\\data-struct\\BinaryTree\\BinaryTree\\BinaryTree\\test.c",
               "RelativeToolTip": "BinaryTree\\test.c",
-              "ViewState": "AgIAAJ0AAAAAAAAAAAAlwK8AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAAKcAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-10-18T09:07:18.696Z",
               "EditorCaption": ""
@@ -62,7 +149,7 @@
           ]
         },
         {
-          "DockedWidth": 863,
+          "DockedWidth": 116,
           "SelectedChildIndex": -1,
           "Children": [
             {
