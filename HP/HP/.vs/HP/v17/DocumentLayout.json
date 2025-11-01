@@ -14,8 +14,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
@@ -26,9 +30,9 @@
               "Title": "HP.h",
               "DocumentMoniker": "D:\\code\\data-struct\\HP\\HP\\HP\\HP.h",
               "RelativeDocumentMoniker": "HP\\HP.h",
-              "ToolTip": "D:\\code\\data-struct\\HP\\HP\\HP\\HP.h*",
-              "RelativeToolTip": "HP\\HP.h*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\code\\data-struct\\HP\\HP\\HP\\HP.h",
+              "RelativeToolTip": "HP\\HP.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-10-14T14:43:33.216Z",
               "EditorCaption": ""
