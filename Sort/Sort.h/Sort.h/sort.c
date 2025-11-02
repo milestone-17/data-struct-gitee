@@ -93,12 +93,12 @@ void ShellSort(int* a, int n)
 	}
 	
 }
-void swap(int* p1, int* p2)
-{
-	int temp= *p1;
-	*p1 = *p2;
-	*p2 = temp;
-}
+//void swap(int* p1, int* p2)
+//{
+//	int temp= *p1;
+//	*p1 = *p2;
+//	*p2 = temp;
+//}
 void  SelectionSort(int* a, int n)
 {
 	//同时排大小
@@ -224,6 +224,7 @@ void QuickSort1(int* a, int left,int right)
 	}
 }
 //自省排序
+#include"HP1.h"
 void IntroSort(int* a, int left, int right, int depth, int defaultDepth)
 {
 	if (left >= right)
@@ -237,8 +238,9 @@ void IntroSort(int* a, int left, int right, int depth, int defaultDepth)
 	{
 		if (depth > defaultDepth)
 		{
-			//堆排序
+			AdDn(a, right - left+1);
 		}
+		depth++;
 		// 随机选key
 		int randi = left + (rand() % (right - left));
 		swap(&a[left], &a[randi]);

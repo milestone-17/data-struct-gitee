@@ -123,9 +123,11 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="HP1.h" />
     <ClInclude Include="Sort.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="hp1.c" />
     <ClCompile Include="sort.c" />
     <ClCompile Include="test.c" />
   </ItemGroup>

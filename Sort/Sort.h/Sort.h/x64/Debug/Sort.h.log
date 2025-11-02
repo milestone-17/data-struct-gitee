@@ -1,4 +1,8 @@
-﻿  sort.c
+﻿  hp1.c
+  sort.c
+D:\code\data-struct\Sort\Sort.h\Sort.h\sort.c(126,3): warning C4013: “swap”未定义；假设外部返回 int
+D:\code\data-struct\Sort\Sort.h\Sort.h\HP1.h(17,6): error C2371: “swap”: 重定义；不同的基类型
+  (编译源文件“sort.c”)
+  
   test.c
   正在生成代码...
-  Sort.h.vcxproj -> D:\code\data-struct\Sort\Sort.h\x64\Debug\Sort.h.exe

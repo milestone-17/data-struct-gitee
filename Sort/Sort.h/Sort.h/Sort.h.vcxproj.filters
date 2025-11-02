@@ -18,12 +18,18 @@
     <ClInclude Include="Sort.h">
       <Filter>头文件</Filter>
     </ClInclude>
+    <ClInclude Include="HP1.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="sort.c">
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="test.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="hp1.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>

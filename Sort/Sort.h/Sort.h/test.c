@@ -17,8 +17,8 @@ int main()
 	//MergeSortNonR(arr, sz);
 	//CountSort(arr, sz);
 	//快排之三路划分
-	srand((unsigned int)time(NULL));
-	QuickSort3(arr,0,sz-1);
+	//srand((unsigned int)time(NULL));
+	QuickSort2(arr,0,sz-1);
 	Print(arr, sz);
 	return 0;
 }
